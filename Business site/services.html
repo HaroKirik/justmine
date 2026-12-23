@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наши Услуги — Eco-friendly homes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Eco-friendly homes</h1>
+    <p>Полный цикл строительства и подключения зеленой энергетики</p>
+</header>
+
+<nav class="menu">
+    <div class="nav-container">
+        <a href="index.html" class="mobile-brand">🌱 Eco-friendly homes</a>
+        <button class="burger-btn" onclick="toggleMenu()" aria-label="Открыть меню">☰</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О компании</a>
+            <a href="services.html" class="active">Услуги</a>
+            <a href="products.html">Товары</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="contacts.html" class="order-button">Заказать</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <section class="block">
+        <h2>Наши услуги</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <span class="icon">🏗️</span>
+                <h3>Постройка домов и ремонт</h3>
+                <p>Возведение стен методом 3D-печати, кровельные работы и утепление.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">☀️</span>
+                <h3>Проводка солнечных батарей</h3>
+                <p>Установка солнечных панелей, инверторов и накопителей энергии.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">🏠</span>
+                <h3>Обустройство нового жилья</h3>
+                <p>Чистовая отделка, разводка коммуникаций и ландшафтный дизайн.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="block">
+        <h2>Калькулятор стоимости дома</h2>
+        <p>Рассчитайте ориентировочную стоимость с учетом дополнительных опций</p>
+        <div class="calculator-box">
+            <div class="calc-row">
+                <label for="houseSelect">Выберите базовый проект:</label>
+                <select id="houseSelect" onchange="calculateTotal()">
+                    <option value="1.92">Маленький дом (3D-печать) — 1,92 млн ₸</option>
+                    <option value="14">Средний дом (3 комнаты) — 14 млн ₸</option>
+                    <option value="35">Большой дом (2 этажа) — 35 млн ₸</option>
+                </select>
+            </div>
+
+            <label class="calc-checkbox">
+                <input type="checkbox" id="solarOpt" onchange="calculateTotal()">
+                <span>Добавить комплект солнечных батарей (+1,2 млн ₸)</span>
+            </label>
+
+            <label class="calc-checkbox">
+                <input type="checkbox" id="interiorOpt" onchange="calculateTotal()">
+                <span>Обустройство жилья «под ключ» (+1,5 млн ₸)</span>
+            </label>
+
+            <div class="calc-result">
+                Итоговая стоимость: <span id="totalPrice">1.92</span> млн ₸
+            </div>
+        </div>
+    </section>
+</main>
+
+<div class="cart-bar">
+    <span>Выбрано проектов: <strong id="counter">0</strong></span>
+    <a href="contacts.html">Оформить →</a>
+</div>
+
+<footer>
+    <h2>Контакты</h2>
+    <p>Телефон: +7 771 352 8940</p>
+    <p>Email: Ecofriendlyhomescompany@gmail.com</p>
+    <p>Поддержка на связи 24/7</p>
+    <a href="https://kemvostok.kz/" target="_blank">Основной сайт</a>
+</footer>
+<button onclick="goToTop()">Наверх ↑</button>
+<script src="script.js"></script>
+</body>
+</html>

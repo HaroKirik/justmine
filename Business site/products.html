@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товары — Eco-friendly homes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Каталог эко-домов</h1>
+    <p>Выберите готовый проект с возможностью индивидуальной доработки</p>
+</header>
+
+<nav class="menu">
+    <div class="nav-container">
+        <a href="index.html" class="mobile-brand">🌱 Eco-friendly homes</a>
+        <button class="burger-btn" onclick="toggleMenu()" aria-label="Открыть меню">☰</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Главная</a>
+            <a href="about.html">О компании</a>
+            <a href="services.html">Услуги</a>
+            <a href="products.html" class="active">Товары</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="contacts.html" class="order-button">Заказать</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <section class="block">
+        <h2>Наши товары</h2>
+        <div class="products">
+            <div class="product-card">
+                <span class="sale">СКИДКА 20%</span>
+                <img src="images/i5.jpg" alt="Маленький дом" class="product-image">
+                <div class="product-info">
+                    <h3>Маленький дом</h3>
+                    <p class="desc">2 комнаты с лоджией и санузлом, напечатанный на 3D-принтере.</p>
+                    <div class="price-box">
+                        <span class="old-price">2,4 млн ₸</span>
+                        <span class="price">1,92 млн ₸</span>
+                    </div>
+                    <button onclick="orderProduct('Маленький дом')">
+                        Добавить в корзину
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/i2.jpg" alt="Средний дом" class="product-image">
+                <div class="product-info">
+                    <h3>Средний дом</h3>
+                    <p class="desc">3 комнаты с коридором и раздельным санузлом.</p>
+                    <div class="price-box">
+                        <span class="price">14 млн ₸</span>
+                    </div>
+                    <button onclick="orderProduct('Средний дом')">
+                        Добавить в корзину
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/i4.jpg" alt="Большой дом" class="product-image">
+                <div class="product-info">
+                    <h3>Большой дом</h3>
+                    <p class="desc">Два этажа с винтовой лестницей, от 3 до 5 комнат на каждом этаже.</p>
+                    <div class="price-box">
+                        <span class="price">35 млн ₸</span>
+                    </div>
+                    <button onclick="orderProduct('Большой дом')">
+                        Добавить в корзину
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 28px;">
+            <p id="message" style="font-weight: 600; color: var(--primary); margin-bottom: 12px;"></p>
+            <a href="contacts.html" class="btn-primary" style="max-width: 280px;">Перейти к оформлению</a>
+        </div>
+    </section>
+</main>
+
+<div id="toast" class="toast"></div>
+<div class="cart-bar">
+    <span>Выбрано товаров: <strong id="counter">0</strong></span>
+    <a href="contacts.html">Оформить →</a>
+</div>
+
+<footer>
+    <h2>Контакты</h2>
+    <p>Телефон: +7 771 352 8940</p>
+    <p>Email: Ecofriendlyhomescompany@gmail.com</p>
+    <p>Поддержка на связи 24/7</p>
+    <a href="https://kemvostok.kz/" target="_blank">Основной сайт</a>
+</footer>
+<button onclick="goToTop()">Наверх ↑</button>
+<script src="script.js"></script>
+</body>
+</html>
+```[cite: 4]
+
+Следующий на очереди: `services.html`. Напиши «след».

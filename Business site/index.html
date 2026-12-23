@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-friendly homes — Экологичные дома</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Eco-friendly homes</h1>
+    <p>Современные экологичные дома с зеленой энергетикой по доступной цене</p>
+</header>
+
+<nav class="menu">
+    <div class="nav-container">
+        <a href="index.html" class="mobile-brand">🌱 Eco-friendly homes</a>
+        <button class="burger-btn" onclick="toggleMenu()" aria-label="Открыть меню">☰</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html" class="active">Главная</a>
+            <a href="about.html">О компании</a>
+            <a href="services.html">Услуги</a>
+            <a href="products.html">Товары</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="contacts.html" class="order-button">Заказать</a>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <section class="block">
+        <h2>О нас</h2>
+        <p>
+            Мы предлагаем строительство домов, которые не вредят внешней экологии и доступны для большинства семей. В наших проектах используется зеленая энергетика и современные технологии 3D-печати. Наша цель — создать безопасное для природы и комфортное для жизни жилье.
+        </p>
+    </section>
+
+    <section class="block">
+        <h2>Наши услуги</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <span class="icon">🏡</span>
+                <h3>Постройка и ремонт</h3>
+                <p>Возведение экологичных 3D-домов и капитальный ремонт под ключ.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">☀️</span>
+                <h3>Солнечные батареи</h3>
+                <p>Проектирование и монтаж автономной зеленой энергетики.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">🛋️</span>
+                <h3>Обустройство жилья</h3>
+                <p>Экологичная внутренняя отделка и подготовка дома к заселению.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="block">
+        <h2>Наши постройки</h2>
+        <div class="products">
+            <div class="product-card">
+                <span class="sale">СКИДКА 20%</span>
+                <img src="images/i5.jpg" alt="Маленький дом" class="product-image">
+                <div class="product-info">
+                    <h3>Маленький дом</h3>
+                    <p class="desc">2 комнаты с лоджией и санузлом, напечатанный на 3D-принтере.</p>
+                    <div class="price-box">
+                        <span class="old-price">2,4 млн ₸</span>
+                        <span class="price">1,92 млн ₸</span>
+                    </div>
+                    <button onclick="orderProduct('Маленький дом (1,92 млн ₸)')">Выбрать проект</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/i2.jpg" alt="Средний дом" class="product-image">
+                <div class="product-info">
+                    <h3>Средний дом</h3>
+                    <p class="desc">3 просторные комнаты с коридором и раздельным санузлом.</p>
+                    <div class="price-box">
+                        <span class="price">14 млн ₸</span>
+                    </div>
+                    <button onclick="orderProduct('Средний дом (14 млн ₸)')">Выбрать проект</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/i4.jpg" alt="Большой дом" class="product-image">
+                <div class="product-info">
+                    <h3>Большой дом</h3>
+                    <p class="desc">Два этажа с винтовой лестницей, от 3 до 5 комнат на каждом этаже.</p>
+                    <div class="price-box">
+                        <span class="price">35 млн ₸</span>
+                    </div>
+                    <button onclick="orderProduct('Большой дом (35 млн ₸)')">Выбрать проект</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="block">
+        <h2>Наши преимущества</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <span class="icon">🌍</span>
+                <h3>Доступность</h3>
+                <p>Отличное качество для всех слоев населения.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">🔍</span>
+                <h3>Контроль качества</h3>
+                <p>Самостоятельная проверка всего оборудования дома.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">⚡</span>
+                <h3>Скорость</h3>
+                <p>Быстрая работа без потери надежности и качества.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">💰</span>
+                <h3>Выгодные цены</h3>
+                <p>Честная смета и экономия на коммунальных счетах.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="block">
+        <h2>Как сделать заказ?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <span class="icon">1️⃣</span>
+                <h3>Выберите проект</h3>
+                <p>Подберите подходящий дом или услугу в каталоге.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">2️⃣</span>
+                <h3>Свяжитесь с нами</h3>
+                <p>Оставьте заявку на сайте или позвоните по телефону.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">3️⃣</span>
+                <h3>Оформите договор</h3>
+                <p>Согласуем детали, сроки и комплектацию.</p>
+            </div>
+            <div class="feature-card">
+                <span class="icon">4️⃣</span>
+                <h3>Заселяйтесь</h3>
+                <p>Получите готовый экологичный дом вашей мечты.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="action-buttons">
+        <a href="contacts.html" class="action-btn order">📝 Заказать услугу</a>
+        <a href="tel:+77714578960" class="action-btn call">📞 Позвонить нам</a>
+        <a href="mailto:Ecofriendlyhomescompany@gmail.com" class="action-btn email">✉️ Написать на email</a>
+    </div>
+</main>
+
+<div id="toast" class="toast"></div>
+<div class="cart-bar">
+    <span>Выбрано проектов: <strong id="counter">0</strong></span>
+    <a href="contacts.html">Оформить →</a>
+</div>
+
+<footer>
+    <h2>Контакты</h2>
+    <p>Телефон: +7 771 457 8960</p>
+    <p>Email: Ecofriendlyhomescompany@gmail.com</p>
+    <p>Поддержка на связи 24/7</p>
+    <a href="https://kemvostok.kz/" target="_blank">Основной сайт партнера</a>
+</footer>
+
+<button onclick="goToTop()">Наверх ↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
